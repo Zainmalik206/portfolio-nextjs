@@ -52,6 +52,7 @@ export interface CaseStudy {
   slug?: string;
   title: string;
   subtitle?: string;
+  client?: string;
   category?: string;
   role?: string;
   duration?: string;
@@ -75,7 +76,8 @@ export interface CertificationItem {
   slug?: string;
   title: string;
   issuer: string;
-  date: string;
+  date?: string;
+  issueDate?: string;
   description?: string;
   credentialId?: string;
   image?: string;
