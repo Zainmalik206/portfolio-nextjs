@@ -22,7 +22,7 @@ type FilterType = "all" | "certificates" | "recommendation";
 
 function isRecommendation(cert: Certification) {
   return (
-    cert.id.toLowerCase().includes("recom") ||
+    (cert.id?.toLowerCase().includes("recom") ?? false) ||
     cert.title.toLowerCase().includes("recommendation")
   );
 }
@@ -176,7 +176,7 @@ export default function CertificationsPage() {
 
             return (
               <motion.article
-                key={cert.id}
+                key={cert.id ?? cert.title}
                 layout
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -387,11 +387,5 @@ export default function CertificationsPage() {
         )}
       </AnimatePresence>
     </div>
-  );
-}
-function isRecommendation(cert: Certification) {
-  return (
-    (cert.id?.toLowerCase().includes("recom") ?? false) ||
-    cert.title.toLowerCase().includes("recommendation")
   );
 }
