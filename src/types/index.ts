@@ -53,6 +53,7 @@ export interface CaseStudy {
   title: string;
   subtitle?: string;
   client?: string;
+  organization?: string;
   category?: string;
   role?: string;
   duration?: string;
@@ -61,11 +62,15 @@ export interface CaseStudy {
   problem?: string;
   challenge?: string;
   solution?: string;
+  architecture?: string;
+  impact?: string | string[];
+  results?: string[];
   outcomes?: string[];
   highlights?: string[];
   metrics?: string[];
   stack?: string[];
   tech?: string[];
+  techStack?: string[];
   tags?: string[];
   link?: string;
   liveUrl?: string;
@@ -80,13 +85,20 @@ export interface CertificationItem {
   issuer: string;
   date?: string;
   issueDate?: string;
+  summary?: string;
   description?: string;
+  takeaways?: string[];
   credentialId?: string;
+  credentialNumber?: string;
   image?: string;
   imageUrl?: string;
+  issuerLogo?: string;
   verifyUrl?: string;
   credentialUrl?: string;
+  skills?: string[];
 }
+
+
 
 export interface SkillItem {
   name: string;
