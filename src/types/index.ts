@@ -58,3 +58,30 @@ export interface Project {
   status?: "Live" | "In Progress" | string;
   featured?: boolean;
 }
+export interface CaseStudy {
+  id: string;
+  title: string;
+  summary?: string;
+  description?: string;
+  stack?: string[];
+  tech?: string[];
+  link?: string;
+  githubUrl?: string;
+  image?: string;
+}
+
+export interface CertificationItem {
+  id?: string;
+  title: string;
+  issuer: string;
+  date: string;
+  credentialId?: string;
+  image?: string;
+  verifyUrl?: string;
+}
+
+export interface SkillItem {
+  name: string;
+  level?: number;
+  category?: string;
+}

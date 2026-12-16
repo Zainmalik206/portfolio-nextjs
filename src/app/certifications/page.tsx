@@ -389,3 +389,9 @@ export default function CertificationsPage() {
     </div>
   );
 }
+function isRecommendation(cert: Certification) {
+  return (
+    (cert.id?.toLowerCase().includes("recom") ?? false) ||
+    cert.title.toLowerCase().includes("recommendation")
+  );
+}
