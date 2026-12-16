@@ -8,6 +8,7 @@ export interface Project {
   tags: string[];
   githubUrl?: string;
   liveUrl?: string;
+  status?: "Live" | "In Progress" | string;
   featured?: boolean;
 }
 
@@ -37,6 +38,7 @@ export interface Education {
 
 export interface Certification {
   id?: string;
+  slug?: string;
   title: string;
   issuer: string;
   date: string;
@@ -45,39 +47,40 @@ export interface Certification {
   verifyUrl?: string;
 }
 
-export interface Project {
-  id: string;
-  _id?: string;
-  title: string;
-  slug: string;
-  description: string;
-  image: string;
-  tags: string[];
-  githubUrl?: string;
-  liveUrl?: string;
-  status?: "Live" | "In Progress" | string;
-  featured?: boolean;
-}
 export interface CaseStudy {
   id: string;
+  slug?: string;
   title: string;
+  subtitle?: string;
+  category?: string;
+  role?: string;
+  duration?: string;
   summary?: string;
   description?: string;
+  challenge?: string;
+  solution?: string;
+  highlights?: string[];
+  metrics?: string[];
   stack?: string[];
   tech?: string[];
+  tags?: string[];
   link?: string;
+  liveUrl?: string;
   githubUrl?: string;
   image?: string;
 }
 
 export interface CertificationItem {
   id?: string;
+  slug?: string;
   title: string;
   issuer: string;
   date: string;
+  description?: string;
   credentialId?: string;
   image?: string;
   verifyUrl?: string;
+  credentialUrl?: string;
 }
 
 export interface SkillItem {
