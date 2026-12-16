@@ -58,8 +58,10 @@ export interface CaseStudy {
   duration?: string;
   summary?: string;
   description?: string;
+  problem?: string;
   challenge?: string;
   solution?: string;
+  outcomes?: string[];
   highlights?: string[];
   metrics?: string[];
   stack?: string[];
@@ -81,6 +83,7 @@ export interface CertificationItem {
   description?: string;
   credentialId?: string;
   image?: string;
+  imageUrl?: string;
   verifyUrl?: string;
   credentialUrl?: string;
 }
