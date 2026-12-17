@@ -23,7 +23,7 @@ export const projectsData: Project[] = [
     image: "/images/vel.jpg",
     tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion"],
     githubUrl: "https://github.com/Zainmalik206",
-    liveUrl: "https://example.com",
+    liveUrl: "https://veloop-rewards.vercel.app/",
     status: "Live",
     featured: true,
   },
